@@ -1,3 +1,41 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="app_name">Règle</string>
+    <string name="navigation_drawer_open">Ouvrir le menu de navigation</string>
+    <string name="navigation_drawer_close">Fermer le menu de navigation</string>
+    <string name="about_author_contributors">et contributeurs.</string>
+    <string name="about_affiliation">En coopération avec</string>
+    <string name="more_info">Pour plus d\'informations :</string>
+    <string name="about">À propos</string>
+    <string name="okay">Ok</string>
+    <string name="help">Aide</string>
+    <string name="version_number">Version v%s</string>
+    <string name="mode">Mode</string>
+    <string name="ruler">Règle</string>
+    <string name="calibrate">Calibrer</string>
+    <string name="measureLineHeading">1. Mesurer</string>
+    <string name="measureLine">Veuillez mesurer la longueur de la ligne ci-dessous aussi précisément que possible.</string>
+    <string name="headingEnter">2. Saisissez la longueur mesurée</string>
+    <string name="calibrateConfirmButton">Calibrer</string>
+    <string name="noInput">Veuillez entrer la longueur de la ligne.</string>
+    <string name="calibrationDone">Calibration terminée.</string>
+    <string name="calibrationMM">mm</string>
+    <string name="calibrationInch">pouces</string>
+    <string name="settings">Préférences</string>
+    <string name="action_calibration">Calibrer</string>
+    <string name="action_resetcalibration">Réinitialiser la calibration</string>
+    <string name="calibrationReset">Calibration réinitialisée.</string>
+    <string name="pref_ruler">Réglages de la règle</string>
+    <string name="pref_leftruler_default">cm</string>
+    <string name="pref_rightruler_default">pouces</string>
+    <string name="pref_anglemeasure">Mesure d\'angle</string>
+    <string name="welcome">Bienvenu</string>
+    <string name="difficulty_description_headline">Paramètres</string>
+    <string name="disclaimer_check">J\'ai lu l\'avertissement à propos d’éventuels arrondis.</string>
+    <string name="viewhelp">Afficher l\'aide</string>
+    <string name="help_overview_heading">Aperçu</string>
+    <string name="help_calibration">Calibration manuelle</string>
+    <string name="help_disclaimer">Avertissement</string>
+    <string name="help_permissions_heading">Autorisations</string>
+    <string name="about_author">Auteur :</string>
 </resources>
