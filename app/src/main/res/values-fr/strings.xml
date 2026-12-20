@@ -38,4 +38,22 @@
     <string name="help_disclaimer">Avertissement</string>
     <string name="help_permissions_heading">Autorisations</string>
     <string name="about_author">Auteur :</string>
+    <string name="calibrationWarning">L\'étalonnage manuel ne peut pas éliminer toutes les inexactitudes dues à l\'arrondissement.</string>
+    <string name="pref_leftruler">Mesureur gauche</string>
+    <string name="pref_leftruler_verbose">Que faut-il afficher sur le mesureur gauche ?</string>
+    <string name="pref_rightruler">Mesureur droit</string>
+    <string name="pref_rightruler_verbose">Que faut-il afficher sur le mesureur droit ?</string>
+    <string name="pref_anglemeasure_verbose">Activer l\'échelle pour la mesure d\'angle ?</string>
+    <string name="pref_anglemeasure_default">Désactivé</string>
+    <string name="field_select_description">Cette application fournit des règles et des mesures d\'angle sur votre écran.</string>
+    <string name="difficulty_description">Vous pouvez modifier les unités de mesure dans les paramètres. Dans le menu d\'action, vous pouvez calibrer la règle (facultatif).</string>
+    <string name="disclaimer">Cette application n\'est pas un appareil de mesure professionnellement calibré. Cette application peut être étalonnée manuellement, ce qui peut minimiser l\'erreur. Cependant, en fonction de l\'appareil, il pourrait encore y avoir des erreurs d\'arrondissement.</string>
+    <string name="disclaimer_check_toast">Veuillez vérifier que vous avez lu l\'avertissement.</string>
+    <string name="pref_calibration_summary">Vous pouvez calibrer manuellement la règle via l\'option calibrer dans le menu d\'action.</string>
+    <string name="help_permissions_description">Privacy Friendly Ruler ne nécessite aucune autorisation Android.</string>
+    <string name="pref_units_summary">Vous pouvez afficher une règle en cm, une règle en pouce ou aucune règle à gauche et sur le côté droit de l\'écran. Les deux règles peuvent être définies séparément dans le menu de l\'option.</string>
+    <string name="pref_angles_summary">Vous pouvez afficher une mesure d\'angle en degrés ou radian sur le côté gauche de l\'écran.</string>
+    <string name="help_intro">L\'application Privacy Friendly Ruler transforme votre téléphone en une règle pour des mesures rapides, à la volée.</string>
+    <string name="privacy_friendly">Cette application appartient au groupe d\'applications respectueuses de la vie privée développé par le Karlsruhe Institute of Technology. Code source sous licence GPLv3. Images copyright KIT et Google Inc.</string>
+    <string name="field_select_description_headline">Bienvenue dans Privacy Friendly Ruler</string>
 </resources>
